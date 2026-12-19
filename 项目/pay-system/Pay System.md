@@ -2,3 +2,4 @@
 
 # Jaeger
 
+# NATS JetStream
