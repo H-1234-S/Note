@@ -249,3 +249,52 @@ public class Student {
 
 JVM 会根据你传入的参数数量和类型，选择对应的构造方法。
 
+### 默认构造方法
+
+如果你没有定义任何构造方法，Java 编译器会自动提供一个无参构造方法。
+
+## this 关键字
+
+`this` 表示当前对象的引用，用 this 来明确访问当前对象的属性
+
+### **this()**
+
+> **this()：调用其他构造方法**
+
+``` java
+public class Student {
+
+    String name;
+    int age;
+
+    public Student() {
+        this("未知", 0);
+    }
+
+    public Student(String name, int age) {
+        this.name = name;
+        this.age = age;
+    }
+}
+```
+
+``` java
+this("未知", 0);
+```
+
+表示调用当前类中的另一个有参构造方法。
+
+> **注意：**
+
+`this()` 必须是构造方法中的第一条语句。
+
+## 封装
+
+**封装就是将对象的属性和方法组织在一起，同时控制外部代码访问对象内部数据的方式。**
+
+## **getter 和 setter**
+
+
+
+
+
