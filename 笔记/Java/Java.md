@@ -170,5 +170,20 @@ public class Student {
     }
 }
 
-// 实例化l
+// 实例化类
+public class Main {
+
+    public static void main(String[] args) {
+
+        Student s1 = new Student();
+
+        System.out.println(s1.name);
+        System.out.println(s1.age);
+    }
+}
 ```
+
+### **无参构造方法**
+
+无参构造方法就是没有参数的构造方法。
+
