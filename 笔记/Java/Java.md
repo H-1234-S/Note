@@ -204,7 +204,7 @@ public class Student {
 
 有参构造方法就是在创建对象时，可以通过参数传入初始值。
 
-``` j'a'v
+``` java
 public class Student {
 
     String name;
@@ -217,4 +217,11 @@ public class Student {
 
     }
 }
+
+// 创建对象
+Student s1 = new Student("张三", 20);
+Student s2 = new Student("李四", 21);
 ```
+
+### **构造方法重载**
+
