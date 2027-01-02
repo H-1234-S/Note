@@ -364,4 +364,72 @@ public class 子类 extends 父类 {
 }
 ```
 
+### 方法重写
+
+继承除了可以复用父类属性和方法，还有一个重要功能：**子类可以重新实现父类的方法。**
+
+父类 Person：
+
+``` java
+public class Person {
+
+    public void introduce() {
+        System.out.println("我是一个人");
+    }
+}
+```
+
+子类 Student：
+
+``` java
+public class Student extends Person {
+
+    @Override
+    public void introduce() {
+        System.out.println("我是一个学生");
+    }
+}
+```
+
+子类 Teacher：
+
+``` java
+public class Teacher extends Person {
+
+    @Override
+    public void introduce() {
+        System.out.println("我是一名老师");
+    }
+}
+```
+
+Main.java：
+
+``` java
+public class Main {
+
+    public static void main(String[] args) {
+
+        Student s1 = new Student();
+
+        Teacher t1 = new Teacher();
+
+        s1.introduce();
+
+        t1.introduce();
+    }
+}
+
+// 
+
+
+```
+
+输出：
+
+```
+我是一个学生
+我是一名老师
+```
+
 
