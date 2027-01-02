@@ -425,7 +425,60 @@ public class Main {
 // 我是一名老师
 ```
 
-## **super 关键字**
+### **super 关键字**
 
 `super` 表示当前对象的父类部分，可以用于访问父类中可访问的成员。
 
+```java
+
+// 父类
+public class Person {
+
+    protected String name;
+
+    public Person(String name) {
+        this.name = name;
+
+        System.out.println("Person 构造方法执行");
+    }
+}
+
+// 子类
+public class Student extends Person {
+
+    private int studentId;
+
+    public Student(String name, int studentId) {
+
+        super(name);
+
+        this.studentId = studentId;
+
+        System.out.println("Student 构造方法执行");
+    }
+}
+
+// 输出
+// Person 构造方法执行
+// Student 构造方法执行
+```
+
+> **注意：**
+
+如果没有显式写 `super()`，编译器通常会尝试在子类构造方法第一行插入无参 `super()`。
+
+因此，如果父类没有无参构造方法，子类就必须显式调用一个合适的父类构造方法。
+
+## 抽象类
+
+使用 `abstract` 修饰的类就是抽象类，父类不具体实现，由子类决定怎么实现
+
+抽象类不能直接创建对象；抽象类可以有普通方法
+
+### 抽象方法
+
+抽象方法就是只有方法声明，没有方法体的方法
+
+``` java
+public abstract void work();
+```
