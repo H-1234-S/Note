@@ -292,8 +292,63 @@ this("未知", 0);
 
 **封装就是将对象的属性和方法组织在一起，同时控制外部代码访问对象内部数据的方式。**
 
+> 为什么有封装？
+
+用于统一校验和处理数据，这样就可以保护对象内部数据的合理性。
+
+例如：
+
+- 不允许外部随意修改账户余额。
+    
+- 需要通过指定的方法存款。
+    
+- 需要通过指定的方法取款。
+    
+- 取款前检查账户是否被冻结。
+    
+- 取款前检查余额是否足够。
+
+### 修饰符
+
+|修饰符|同一个类|同包|子类（不同包）|其他包|
+|---|---|---|---|---|
+|private|可以|不可以|不可以|不可以|
+|默认（无修饰符）|可以|可以|不可以|不可以|
+|protected|可以|可以|可以|不可以|
+|public|可以|可以|可以|可以|
+
+使用 private 修饰属性后，其他类不能直接访问这个属性，只能当前类可以访问。
 ## **getter 和 setter**
 
+### getter
+
+用于获取属性值
+
+``` java
+public class Student {
+
+    private String name;
+
+    public String getName() {
+        return name;
+    }
+}
+```
+
+### setter
+
+用于修改属性值
+
+``` java
+public class Student {
+
+    private String name;
+
+    public void setName(String name) {
+        this.name = name;
+    }
+}
+```
 
 
 
