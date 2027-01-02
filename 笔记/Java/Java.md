@@ -482,3 +482,34 @@ public class Student extends Person {
 ``` java
 public abstract void work();
 ```
+
+## 多态
+
+### 向上转型
+
+``` java
+Person p1 = new Student("张三");
+Person p2 = new Teacher("王老师");
+```
+
+Person 是父类，为什么可以用 Person 类型的变量接收 Student 和 Teacher 对象？
+
+因为 Student 和 Teacher 都是 Person 的子类。
+
+这叫作**向上转型（Upcasting）**。
+
+**调用：**
+
+``` java
+p1.work();
+p2.work();
+
+// 输出
+// 正在学习 Java
+// 正在讲授 Java
+```
+
+> **多态的核心：父类引用指向子类对象，调用被重写的方法时，实际执行哪个方法取决于对象的真实类型。**
+
+
+
