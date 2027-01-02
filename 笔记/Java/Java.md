@@ -350,6 +350,18 @@ public class Student {
 }
 ```
 
+# **继承、抽象类与多态**
 
+## 继承
+
+**一个类可以继承另一个类的属性和方法，从而复用父类的代码。**
+
+Java 使用 `extends` 关键字实现继承。
+
+``` java
+public class 子类 extends 父类 {
+
+}
+```
 
 
