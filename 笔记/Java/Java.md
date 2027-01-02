@@ -187,3 +187,34 @@ public class Main {
 
 无参构造方法就是没有参数的构造方法。
 
+``` java
+public class Student {
+
+    String name;
+    int age;
+
+    public Student() {
+        name = "未知";
+        age = 0;
+    }
+}
+```
+
+### **有参构造方法**
+
+有参构造方法就是在创建对象时，可以通过参数传入初始值。
+
+``` j'a'v
+public class Student {
+
+    String name;
+    int age;
+
+    public Student(String n, int a) {
+
+        name = n;
+        age = a;
+
+    }
+}
+```
