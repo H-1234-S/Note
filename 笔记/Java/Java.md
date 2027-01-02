@@ -225,3 +225,27 @@ Student s2 = new Student("李四", 21);
 
 ### **构造方法重载**
 
+``` java
+public class Student {
+
+    String name;
+    int age;
+
+    // 无参构造方法
+    public Student() {
+        name = "未知";
+        age = 0;
+    }
+
+    // 有参构造方法
+    public Student(String name, int age) {
+        this.name = name;
+        this.age = age;
+    }
+}
+```
+
+两个构造方法都可以使用。
+
+JVM 会根据你传入的参数数量和类型，选择对应的构造方法。
+
